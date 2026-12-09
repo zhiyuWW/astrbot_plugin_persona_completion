@@ -1,0 +1,36 @@
+[project]
+name = "astrbot_plugin_persona_completion"
+version = "1.0.0"
+description = "按陪伴窗口与种类授权，从本地提示词库检索情景提示并临时注入的 AstrBot 插件；不改系统提示词、不联网、素材只读。"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "知鱼" }]
+keywords = ["astrbot", "astrbot-plugin", "prompt", "persona", "rag"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Plugins",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Chinese (Simplified)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications :: Chat",
+]
+# 无第三方运行时依赖：仅标准库；numpy 为可选加速（缺失时自动降级）。
+dependencies = []
+
+[project.optional-dependencies]
+# 可选：安装 numpy 可加速向量余弦计算，不装也能正常运行。
+numpy = ["numpy"]
+
+[project.urls]
+Homepage = "https://github.com/zhiyuWW/astrbot_plugin_persona_completion"
+Repository = "https://github.com/zhiyuWW/astrbot_plugin_persona_completion"
+Issues = "https://github.com/zhiyuWW/astrbot_plugin_persona_completion/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

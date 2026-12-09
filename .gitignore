@@ -1,0 +1,37 @@
+# ★ 要公开这些内容，请**显式删掉**下面这几行 —— 默认挡是因为泄露不可撤销。
+LEDGER.md
+DECISIONS.md
+JOURNAL.md
+GOALS.md
+LESSONS.md
+PRINCIPLES.md
+.dsh-ledger.json
+/decisions/
+/lessons/
+/goals/
+/_ledger-archive/
+/_ledger-log/
+decisions
+lessons
+goals
+
+# 面板/导入开发期临时数据
+devdata/
+
+# 运行时/测试产物
+__pycache__/
+*.pyc
+.pytest_cache/
+/data/
+
+# 打包产物（用 tools/package.sh 生成，不入库）
+/dist/
+
+# ── 发布补充 ──
+# 本地运行数据、日志与临时文件一律不入库
+*.db
+*.log
+dist/
+*.zip
+.DS_Store
+devdata/*.db

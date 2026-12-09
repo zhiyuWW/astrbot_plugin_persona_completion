@@ -1,0 +1,20 @@
+name: astrbot_plugin_persona_completion
+display_name: 我来教你怎样开口
+version: 1.3.1
+desc: 不同于人格、记忆插件把提示词通通喂她，细节、人味、互动这些只教她一段话就足够——这就是“我来教你怎样开口”。 插件在每轮对话开始时判定「现在是什么场景、想达成什么」，把最贴切的几条检索出来，以临时块形式追加给模型 —— 不改系统提示词、不进会话历史、不联网、素材只读。
+author: 用户
+repo: "https://github.com/zhiyuWW/astrbot_plugin_persona_completion"
+astrbot_version: ">=4.29.0"
+tags:
+  - 人格
+  - 情景
+  - 提示词
+  - 检索
+  - 注入
+views:
+  - name: persona_completion
+    title: 我来教你怎样开口
+    description: 注入对象、提示词库、导入、重建、设置与诊断
+    target: plugin_page
+    version: 1
+    actions: []
